@@ -1,0 +1,69 @@
+h1 {
+    color: rgb(9, 155, 107);
+    background-color: aquamarine;
+}
+header p {
+    background-color: aqua;
+    color: rgb(0, 101, 101);
+}
+a:hover {
+    background-color: blueviolet;
+}
+header {
+    text-transform: capitalize;
+    text-align: center;
+    background-color: rgb(129, 245, 245);
+}
+h2 {
+    color: red;
+}
+li:hover {
+    background-color: rgb(163, 255, 255);
+}
+footer {
+    background-color: aqua;
+    text-align: center;
+    line-height: 20px;
+}
+body {
+    background-color: rgb(185, 251, 229);
+}
+.duy {
+    background-color: rgb(147, 255, 255);
+}
+.hihi:hover {
+    background-color: rgb(184, 254, 254);
+}
+.dichvu {
+    margin: auto;
+    width: 100%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.dangky {
+    margin: auto;
+    width: 100px;
+}
+a {
+    text-decoration: none;
+    font-size: 18px;
+}
+.du {
+    text-align: center;
+}
+label {
+    font-size: 18px;
+}
+input {
+    padding: 5px;
+    width: 100%;
+}
+input:focus {
+    background-color: aqua;
+}
+button {
+    background-color: aquamarine;
+    font-size: 20px;
+}
+div {
+    background-color: aliceblue;
+}
